@@ -1,0 +1,15 @@
+# IDE / Python
+.idea/
+__pycache__/
+*.py[cod]
+*.log
+
+# 数据集与大文件（不随仓库上传）
+水果与蔬菜分类系统/Fruits and Vegetables Image Recognition Dataset/
+实战项目1：AI 手势虚拟拖拽方块/mediapipe离线安装包/
+rfm/online_retail_listing.csv
+*.whl
+*.zip
+*.rar
+*.7z
+*.mp4
